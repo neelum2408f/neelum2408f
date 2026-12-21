@@ -26,5 +26,5 @@ I'm an aspiring **Full-Stack Web & Software Developer** passionate about buildin
 
 ### 📫 Connect With Me
 - **GitHub:** [@neelum2408f](https://github.com/neelum2408f)
-- **Email:** *(yahan apna email add kar lena)*
-- **LinkedIn:** *(jab bana lo toh link add kar lena)*
+- **Email:** neelum2408f@aptechsite.net , neel23am@google.com
+
